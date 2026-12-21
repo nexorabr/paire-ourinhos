@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pairê Cafeteria e Coworking · Ourinhos</title>
+<meta name="description" content="Cafeteria e coworking no centro de Ourinhos. Veja o que tem na casa e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#161b14;--musgo:#24382a;--porta:#34503b;--ambar:#e0a93f;--ambar-esc:#7a5410;--madeira:#8c5a33;--creme:#f4ecdc;--papel:#fbf6ea;--tinta:#1b1f17;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Literata',Georgia,serif;background:var(--papel);color:var(--tinta);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.lab,.btn,summary,legend{font-family:'Josefin Sans',sans-serif}
+.lab{font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--ambar-esc)}
+.dark .lab,.hero .lab{color:var(--ambar)}
+section,footer{padding:clamp(56px,9vw,112px) var(--pad)}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(2rem,6.4vw,3.6rem);line-height:1.05;font-weight:300;letter-spacing:.04em;text-transform:uppercase;margin:14px 0 18px}
+h2 b{font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ambar);color:var(--noite);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;text-decoration:none;border:0;cursor:pointer}
+.btn.o{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1.5px var(--creme)}
+.dark{background:var(--noite);color:var(--creme)}
+.verde{background:var(--porta);color:var(--creme)}
+.aneis{position:absolute;pointer-events:none;color:var(--ambar);opacity:.16}
+/* topo */
+.hero{position:relative;background:var(--noite);color:var(--creme);padding:0;overflow:hidden}
+.hero .foto{aspect-ratio:1/1;position:relative}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,var(--noite))}
+.hero .tx{position:relative;padding:8px var(--pad) 56px;margin-top:-72px;z-index:2}
+.marca{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.marca svg{width:44px;height:44px;color:var(--creme)}
+.marca span{font-family:'Josefin Sans';letter-spacing:.42em;font-weight:600;font-size:1.05rem}
+.hero h1{font-size:clamp(2.5rem,11.5vw,4.2rem);line-height:1;font-weight:300;letter-spacing:.03em;text-transform:uppercase}
+.hero h1 b{display:block;font-weight:700;color:var(--ambar)}
+.hero p.sub{margin:18px 0 26px;max-width:30em;color:#e7dcc4}
+.hero .bt{display:flex;flex-wrap:wrap;gap:12px}
+.script{font-family:'Mrs Saint Delafield',cursive;color:var(--ambar);font-size:2rem;line-height:1;margin-bottom:6px}
+@media(min-width:900px){
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(100vh,860px);align-items:center}
+ .hero .tx{padding:80px var(--pad) 80px max(var(--pad),calc((100vw - 1180px)/2));margin:0;order:1}
+ .hero .foto{order:2;aspect-ratio:auto;height:100%;min-height:640px}
+ .hero .foto::after{inset:0 auto 0 0;width:30%;height:auto;background:linear-gradient(90deg,var(--noite),transparent)}
+}
+/* faixa */
+.faixa{background:var(--ambar);color:var(--noite);padding:22px var(--pad);font-family:'Josefin Sans';font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.9rem}
+.faixa div{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 36px;align-items:center;justify-content:space-between}
+.faixa strong{font-size:1.6rem;letter-spacing:.04em}
+/* vitrine */
+.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:36px}
+.card{background:var(--creme);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5;background:var(--musgo)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .in{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.05rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;line-height:1.15}
+.card p{font-size:.92rem;line-height:1.45;color:#3f4636;flex:1}
+.card .btn{min-height:46px;padding:0 12px;font-size:.75rem;letter-spacing:.1em;margin-top:10px;background:var(--porta);color:var(--creme)}
+@media(min-width:900px){.vit{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.card .in{padding:20px}.card p{font-size:1rem}}
+/* a casa */
+.casa{position:relative;overflow:hidden}
+.casa .gr{display:grid;gap:32px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa .pic img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.casa p{margin-bottom:14px;max-width:34em;color:#e2d8c2}
+@media(min-width:900px){.casa .gr{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px}}
+.frase{font-family:'Josefin Sans';font-weight:300;font-size:clamp(1.7rem,5.6vw,3rem);line-height:1.2;text-transform:uppercase;letter-spacing:.05em;max-width:20em}
+/* cowork */
+.cw{background:var(--creme)}
+.cw .gr{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+.cw .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cw ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.cw li{padding:14px 18px;background:var(--papel);border-left:5px solid var(--porta);font-family:'Josefin Sans';letter-spacing:.06em;font-weight:600}
+@media(min-width:900px){.cw .gr{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:32px}
+.gal figure{min-width:0}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .a,.gal .b{aspect-ratio:4/5}.gal .c{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .c{grid-column:span 2;aspect-ratio:auto}}
+/* depoimento */
+.dep{text-align:left}
+.dep blockquote{font-family:'Literata';font-style:italic;font-size:clamp(1.25rem,4.4vw,2rem);line-height:1.4;max-width:30em;margin:22px 0}
+.dep cite{font-style:normal;font-family:'Josefin Sans';letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--ambar)}
+.est{color:var(--ambar);letter-spacing:.2em;font-size:1.2rem}
+/* pedido */
+.ped{background:var(--papel)}
+.ped form{margin-top:28px;max-width:720px;display:grid;gap:18px}
+fieldset{border:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+legend{font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;font-size:.9rem}
+fieldset label{padding:12px 14px;background:var(--creme);display:flex;align-items:center;font-family:'Josefin Sans';font-weight:600;letter-spacing:.04em;box-shadow:inset 0 0 0 1.5px #d9ccb0}
+label:has(input[type=checkbox]:checked){background:var(--porta);color:var(--creme);box-shadow:none}
+label:has(:focus-visible){outline:3px solid var(--ambar);outline-offset:2px}
+.ped input[type=text]{padding:12px 14px;border:1.5px solid #cdbf9f;background:#fff;font-family:inherit;color:var(--tinta)}
+[data-msg]{padding:16px;background:var(--creme);border-left:5px solid var(--ambar);font-size:.95rem}
+.ped .btn{background:var(--porta);color:var(--creme)}
+/* duvidas */
+.duv{background:var(--creme)}
+details{border-top:1.5px solid #cdbf9f;max-width:780px}
+details:last-of-type{border-bottom:1.5px solid #cdbf9f}
+summary{font-weight:600;letter-spacing:.05em;font-size:1.05rem;padding:8px 0}
+details p{padding:0 0 18px;max-width:36em}
+/* horario */
+.hor .gr{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;font-family:'Josefin Sans';letter-spacing:.06em}
+.hor dt{font-weight:600}.hor dd{color:#e2d8c2}
+.hor address{font-style:normal;margin:14px 0 22px;color:#e2d8c2}
+@media(min-width:900px){.hor .gr{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}}
+footer{background:#0f130d;color:#b9ae94;font-size:.85rem;padding-top:32px;padding-bottom:104px;text-align:center}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;right:24px;width:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="foto" data-abre="0"><img src="img/f0.jpg" alt="Fachada da Pairê à noite, com tijolinho iluminado e porta de vidro" width="1400" height="1400"></div>
+ <div class="tx">
+  <div class="marca" data-abre="1"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><ellipse cx="24" cy="24" rx="20" ry="18"/><ellipse cx="24" cy="24" rx="14" ry="12.5"/><ellipse cx="24" cy="24" rx="8" ry="7"/><ellipse cx="24" cy="24" rx="2.5" ry="2"/></svg><span>PAIRÊ</span></div>
+  <p class="script" data-abre="1">Cafeteria e Coworking</p>
+  <h1 data-abre="2">Café bom<b>no centro de Ourinhos</b></h1>
+  <p class="sub" data-abre="3">Café, brunch, salgados e doces na Rua Euclides da Cunha. Escolha o que quer e mande o pedido direto no WhatsApp.</p>
+  <div class="bt" data-abre="4" data-cta-topo>
+   <a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+   <a class="btn o" data-btn href="#cardapio">Ver o que tem</a>
+  </div>
+ </div>
+</header>
+
+<div class="faixa"><div><span>Nota no Google</span><strong>4,8 &#9733;</strong><span>152 avaliações</span></div></div>
+
+<section id="cardapio">
+ <div class="wrap">
+  <p class="lab">A casa</p>
+  <h2>O que <b>tem na mesa</b></h2>
+  <p style="max-width:34em">Toque em pedir no item que quiser e a mensagem já vai escrita. Os valores a gente passa na conversa.</p>
+  <div class="vit">
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Cappuccino com cacau em caneca de cerâmica" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Café com cacau</h3><p>Servido na caneca de cerâmica da casa, com cacau por cima.</p><a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20cacau." target="_blank" rel="noopener">Pedir</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant recheado com ovos e bacon" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Croissant de ovos e bacon</h3><p>Croissant folhado recheado com ovos mexidos e bacon.</p><a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20o%20croissant%20de%20ovos%20e%20bacon." target="_blank" rel="noopener">Pedir</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/brunch.jpg" alt="Prato de brunch com ovos mexidos, tomates, queijo e pão" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Prato de brunch</h3><p>Ovos mexidos, tomates, queijo fresco e pão francês.</p><a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20o%20prato%20de%20brunch." target="_blank" rel="noopener">Pedir</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine refrigerada com doces e salgados" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Doces e salgados</h3><p>A vitrine do balcão, com opções do dia. Pergunte o que saiu hoje.</p><a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20doces%20e%20salgados%20de%20hoje." target="_blank" rel="noopener">Pedir</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/mug.jpg" alt="Caneca de cerâmica azul com café e cacau" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Café na caneca azul</h3><p>Cafés quentes com cacau, na louça artesanal da casa.</p><a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20quente." target="_blank" rel="noopener">Pedir</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/balcao.jpg" alt="Balcão com viga de madeira, plantas e prateleiras" loading="lazy" width="900" height="1125"></div><div class="in"><h3>Mesa no coworking</h3><p>Espaço para trabalhar tomando café. Pergunte pelas mesas e pela sala de reunião.</p><a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20coworking." target="_blank" rel="noopener">Perguntar</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="dark casa" style="position:relative">
+ <svg class="aneis" style="right:-120px;top:-60px;width:480px;height:480px" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true"><circle cx="50" cy="50" r="48"/><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="32"/><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="16"/><circle cx="50" cy="50" r="8"/></svg>
+ <div class="wrap gr" style="position:relative">
+  <div data-entra="foto"><div class="pic"><img src="img/fachada-dia.jpg" alt="Fachada da Pairê de dia, com placa redonda e vasos" loading="lazy" width="1400" height="1400"></div></div>
+  <div>
+   <p class="lab">A casa</p>
+   <h2>Tijolinho, <b>madeira e verde</b></h2>
+   <p>A Pairê fica na Rua Euclides da Cunha, 555, no Centro de Ourinhos. Por dentro, viga de madeira com plantas, lâmpadas de filamento e uma vitrine com os doces e salgados.</p>
+   <p>É café para sentar um pouco, conversar ou abrir o notebook.</p>
+   <a class="btn" data-btn href="#pedido" style="margin-top:10px">Montar meu pedido</a>
+  </div>
+ </div>
+</section>
+
+<section class="cw">
+ <div class="wrap gr">
+  <div>
+   <p class="lab">Cafeteria e coworking</p>
+   <h2>Trabalhe <b>com café por perto</b></h2>
+   <p>A Pairê é cafeteria e também espaço de coworking, com sala de reunião. Para saber de mesas, horários e valores, é só chamar.</p>
+   <ul><li>Espaço de coworking</li><li>Sala de reunião</li><li>Café, brunch, doces e salgados</li></ul>
+   <a class="btn" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20coworking%20e%20da%20sala%20de%20reuni%C3%A3o." target="_blank" rel="noopener" style="margin-top:22px;background:var(--porta);color:var(--creme)">Saber do coworking</a>
+  </div>
+  <div data-entra="foto"><div class="pic"><img src="img/f4.jpg" alt="Interior da Pairê com viga de plantas, prateleiras e vitrine" loading="lazy" width="1400" height="1867" style="aspect-ratio:4/5"></div></div>
+ </div>
+</section>
+
+
+<section class="dark">
+ <div class="wrap">
+  <p class="lab">Galeria</p>
+  <h2>Dá uma <b>olhada</b></h2>
+  <div class="gal">
+   <figure class="c" data-entra="sobe"><img src="img/fachada-noite.jpg" alt="Entrada da Pairê à noite" loading="lazy" width="1400" height="1120"></figure>
+   <figure class="a"><img src="img/placa.jpg" alt="Placa redonda luminosa da Pairê" loading="lazy" width="1400" height="1260"></figure>
+   <figure class="b"><img src="img/f5.jpg" alt="Mesa com café e croissant" loading="lazy" width="1400" height="2489"></figure>
+   <figure class="b"><img src="img/f1.jpg" alt="Mesa de madeira com caneca e prato de brunch" loading="lazy" width="1400" height="1867"></figure>
+   <figure class="a"><img src="img/f3.jpg" alt="Entrada da Pairê de dia" loading="lazy" width="1400" height="1867"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="dark" style="padding-top:0">
+ <div class="wrap dep">
+  <p class="est" aria-label="5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+  <blockquote>&ldquo;Virei freguês, vou pelo menos uma vez por semana lá quando quero me agradar.&rdquo;</blockquote>
+  <cite>Alexandre E. · no Google</cite>
+ </div>
+</section>
+
+<section class="ped" id="pedido">
+ <div class="wrap">
+  <p class="lab">Monte o pedido</p>
+  <h2>Escolha e <b>mande</b></h2>
+  <form data-pedido="5514997754875" data-oi="Oi, Pairê! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+   <fieldset><legend>O que vai hoje?</legend>
+    <label><input type="checkbox" value="café com cacau" checked>Café com cacau</label>
+    <label><input type="checkbox" value="croissant de ovos e bacon">Croissant</label>
+    <label><input type="checkbox" value="prato de brunch">Brunch</label>
+    <label><input type="checkbox" value="doces">Doces</label>
+    <label><input type="checkbox" value="salgados">Salgados</label>
+    <label><input type="checkbox" value="saber do coworking">Coworking</label>
+   </fieldset>
+   <div><label for="det" style="display:block;margin-bottom:8px;font-family:'Josefin Sans';font-weight:600">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"></div>
+   <p data-msg aria-live="polite">Oi, Pairê! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5514997754875" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv">
+ <div class="wrap">
+  <p class="lab">Dúvidas</p>
+  <h2>Antes de <b>pedir</b></h2>
+  <details><summary>Como faço o pedido?</summary><p>Escolha os itens acima e toque em enviar. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+  <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 8h30 às 19h. Sábado, das 9h às 19h. Domingo fechado.</p></details>
+  <details><summary>Como chego aí?</summary><p>Rua Euclides da Cunha, 555, Centro, Ourinhos. A entrada tem uma placa redonda com o nome Pairê.</p></details>
+  <details><summary>Tem coworking?</summary><p>Sim, a Pairê é cafeteria e coworking. Para mesas e sala de reunião, pergunte no WhatsApp.</p></details>
+ </div>
+</section>
+
+<section class="dark hor" id="horario">
+ <div class="wrap gr">
+  <div>
+   <p class="lab">Horário</p>
+   <h2>Venha <b>tomar um café</b></h2>
+   <dl><dt>Segunda a sexta</dt><dd>8h30 às 19h</dd><dt>Sábado</dt><dd>9h às 19h</dd><dt>Domingo</dt><dd>Fechado</dd></dl>
+  </div>
+  <div>
+   <p class="lab">Endereço</p>
+   <address>Rua Euclides da Cunha, 555<br>Centro, Ourinhos &middot; SP<br>CEP 19900-043</address>
+   <a class="btn" data-btn href="https://maps.google.com/?cid=7169920606677898873" target="_blank" rel="noopener">Abrir no mapa</a>
+   <a class="btn o" data-btn href="https://instagram.com/pairecafeteria" target="_blank" rel="noopener" style="margin-top:12px">@pairecafeteria</a>
+  </div>
+ </div>
+</section>
+<footer>Pairê Cafeteria e Coworking &middot; Ourinhos, SP</footer>
+
+<a class="btn fixo" id="fixo" data-btn href="https://wa.me/5514997754875?text=Oi%2C%20Pair%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
